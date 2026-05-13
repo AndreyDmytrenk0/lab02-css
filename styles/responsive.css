@@ -1,0 +1,40 @@
+/* =========================
+   Адаптивність
+========================= */
+
+@media (max-width: 768px) {
+
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .two-column {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .container {
+    width: min(100% - 20px, 1100px);
+  }
+
+  .section,
+  .form-card {
+    padding: 18px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  video,
+  audio,
+  img {
+    width: 100%;
+  }
+
+}
